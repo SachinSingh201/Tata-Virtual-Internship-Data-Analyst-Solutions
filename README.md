@@ -14,3 +14,6 @@ AI-Enhanced Reporting – To automate reporting and design data visualization
 📈 Outcome
 To improve data analysis efficiency with the help of GenAI technology
 To conduct a complete and comprehensive data analysis, including data visualization and insights, in a simulated business environment, improvising traditional data analysis with GenAI technology.
+
+
+CHANGE THE NAMES IN FILES BEFORE UPLOAIDNG SOLUTIONS
